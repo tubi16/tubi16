@@ -42,7 +42,6 @@ I am a senior (4th-year) Management Information Systems student at Bandırma Ony
 ### 📊 My GitHub Stats
 
 <div align="center">
-  <img src="https://tubi-stats.vercel.app/api?username=tubi16&show_icons=true&theme=tokyonight&hide_border=true" alt="Tubi's GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=tubi16&theme=tokyonight&hide_border=true" alt="Tubi's GitHub Streak" />
 </div>
 
@@ -51,3 +50,7 @@ I am a senior (4th-year) Management Information Systems student at Bandırma Ony
 ### ⚡ Fun Facts
 
 * I use Arch BTW.
+
+<div align="left">
+  <img src="https://komarev.com/ghpvc/?username=tubi16&color=7aa2f7&style=flat&label=Profile%20Views" alt="Profile Views" />
+</div>
