@@ -98,4 +98,6 @@ I write about Linux, networking, and things I've learned while configuring my sy
 
 <div align="center">
 <sub>Usually on Arch. Probably changing a config.</sub>
+<br><br>
+<img src="https://komarev.com/ghpvc/?username=tubi16&amp;color=54787d&amp;style=flat&amp;label=Profile%20views" alt="Profile views" />
 </div>
